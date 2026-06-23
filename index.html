@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Components Catalog</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JS (kept at bottom is also fine, but defer is correct) -->
+    <script src="script.js" defer></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<h1 class="page-title">Space Components Store</h1>
+
+<!-- SEARCH -->
+<div class="filter-container">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="text" id="searchInput" placeholder="Search components...">
+</div>
+
+<!-- CATEGORY -->
+<div class="category-container">
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="power">Power</option>
+        <option value="navigation">Navigation</option>
+        <option value="communication">Communication</option>
+        <option value="propulsion">Propulsion</option>
+    </select>
+</div>
+
+<!-- PRODUCTS CONTAINER -->
+<div id="products"></div>
+
+<!-- TEMPLATE -->
+<template id="product-template">
+    <div class="product">
+        <img class="product-image" alt="Space Component Image">
+        <h2 class="product-title"></h2>
+        <p class="product-category"></p>
+        <p class="product-price"></p>
+    </div>
+</template>
+
+<!-- POPUP (FIXED: safe structure) -->
+<div class="popup-overlay" id="popupOverlay" style="display:none;">
+    <div class="popup-card">
+
+        <span class="close-btn" id="closePopup">&times;</span>
+
+        <img id="popupImage" alt="Popup Image">
+        <h2 id="popupTitle"></h2>
+        <p id="popupCategory"></p>
+        <p id="popupPrice"></p>
+        <p id="popupDescription"></p>
+
+    </div>
+</div>
+
+</body>
+</html>
